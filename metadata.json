@@ -1,0 +1,5 @@
+{
+  "name": "IPv4 Subnetting Tutor v4",
+  "description": "An interactive web application designed to teach and test knowledge on IPv4 subnetting. It includes a study guide and a practice engine powered by Gemini to generate dynamic problems.",
+  "requestFramePermissions": []
+}
