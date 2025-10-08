@@ -81,7 +81,7 @@ export const SettingsModal: React.FC<SettingsModalProps> = ({ isOpen, onClose })
             placeholder="e.g., gemini-2.5-flash"
           />
            <p className="mt-1 text-xs text-gray-500">
-            For OpenRouter, use the full model identifier (e.g., google/gemini-flash-1.5). For Gemini, use 'gemini-2.5-flash'.
+            For OpenRouter, use the full model identifier (e.g., google/gemini-flash-1.5). For Gemini, use 'gemini-2.5-flash'. Note: Free models may require adjusting your <a href="https://openrouter.ai/settings/privacy" target="_blank" rel="noopener noreferrer" className="text-stout-blue hover:underline">data policy settings</a>.
           </p>
         </div>
 
